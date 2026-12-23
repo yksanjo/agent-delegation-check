@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.delegation_check`](https://github.com/yksanjo/agent-guard/blob/main/docs/delegation_check.md), with its full history. This repo is archived.
+
 # agent-delegation-check
 
 Audit a multi-agent delegation graph for unsafe shapes before you deploy it.
